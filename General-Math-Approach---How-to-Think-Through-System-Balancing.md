@@ -1,4 +1,4 @@
-# Here is the current math approach for Talibri 2.0
+# Progressive set of thoughts for building systems that balance
 
 ## General Formula and Approach:
 I will typically work with two types of cost curves, linear and exponential. The main reasons for that are simplicity and compute. For the former reason I tend to prefer linear cost curves and then adjustments to the benefit curve as make sense.
