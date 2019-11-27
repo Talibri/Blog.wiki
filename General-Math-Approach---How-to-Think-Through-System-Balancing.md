@@ -179,3 +179,5 @@ Note that I am trying to keep the curves close out of the box for a reason. In a
 - Additional potions to buy
 
 With the above list, even if the curves are close out of the box there are additional challenges with trying to be accomplished in multiple areas.
+
+Part II - Unreleased: Applying the above to develop difficulty curves for the gathered objects
